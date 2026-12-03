@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPERIAL DESIGN | Автомобильные обои и постеры 4K</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel & Playfair Display для люкс-заголовков, Montserrat & Inter для текста -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'royal': ['Cinzel', 'serif'],
+                        'display': ['Montserrat', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#0A0A0C',
+                        graphite: '#141418',
+                        cardbg: '#18181D',
+                        gold: {
+                            light: '#F3E5AB',
+                            DEFAULT: '#D4AF37',
+                            dark: '#996515',
+                            glow: 'rgba(212, 175, 55, 0.35)'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Базовые стили и золотые градиенты */
+        body {
+            background-color: #0A0A0C;
+            color: #F5F5F7;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #FFF3B0 0%, #D4AF37 50%, #AA771C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-btn-gradient {
+            background: linear-gradient(135deg, #E6C35C 0%, #D4AF37 50%, #B38728 100%);
+            color: #0A0A0C;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.25);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gold-btn-gradient:hover {
+            box-shadow: 0 6px 28px rgba(212, 175, 55, 0.48);
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+        }
+
+        .gold-btn-gradient:active {
+            transform: translateY(0);
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            transition: all 0.35s ease;
+        }
+
+        .gold-border-glow:hover {
+            border-color: rgba(212, 175, 55, 0.7);
+            box-shadow: 0 10px 35px -10px rgba(212, 175, 55, 0.22);
+        }
+
+        /* Декоративные лучи света на фоне */
+        .hero-rays {
+            background: 
+                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16) 0%, rgba(10, 10, 12, 0) 65%),
+                linear-gradient(125deg, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+                linear-gradient(235deg, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+        }
+
+        /* Стилизация скроллбара */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2C2C35;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Анимация блеска для карточек */
+        @keyframes subtlePulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+        .animate-glow {
+            animation: subtlePulse 3s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- ==================== ШАПКА САЙТА (STICKY HEADER) ==================== -->
+    <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-gold/20">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <!-- Логотип -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-full bg-graphite border border-gold/50 flex items-center justify-center shadow-[0_0_15px_rgba(212,175,55,0.2)] group-hover:border-gold transition">
+                    <!-- Иконка Короны SVG -->
+                    <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2 19h20v2H2v-2zm1.15-9.05L6 13l6-7 6 7 2.85-3.05L22 17H2l1.15-7.05zM12 2a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM3.5 6.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3zm17 0a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-royal font-bold text-base sm:text-lg tracking-widest gold-text-gradient leading-none">IMPERIAL</span>
+                    <span class="font-display text-[9px] sm:text-[10px] tracking-[0.32em] text-gray-400 uppercase mt-0.5">DESIGN</span>
+                </div>
+            </a>
+
+            <!-- Переключатель языков RU / EN / AZ + Кнопка Instagram -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Переключатель языков -->
+                <div class="flex items-center bg-graphite p-1 rounded-xl border border-white/10" role="group" aria-label="Language switcher">
+                    <button onclick="setLanguage('ru')" id="lang-ru" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-all">RU</button>
+                    <button onclick="setLanguage('en')" id="lang-en" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-all">EN</button>
+                    <button onclick="setLanguage('az')" id="lang-az" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-all">AZ</button>
+                </div>
+
+                <!-- Прямая ссылка на Instagram -->
+                <a href="https://instagram.com/imperial_.design" target="_blank" rel="noopener noreferrer" 
+                   class="flex items-center gap-1.5 bg-graphite hover:bg-white/10 text-gray-200 border border-gold/30 px-3 py-1.5 rounded-xl text-xs font-medium transition">
+                    <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span class="hidden sm:inline">@imperial_.design</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO СЕКЦИЯ ==================== -->
+    <section class="relative hero-rays pt-10 pb-14 sm:pt-16 sm:pb-20 px-4 border-b border-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Бейдж студийного качества -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-graphite/90 border border-gold/30 mb-6">
+                <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                <span data-i18n="heroBadge" class="text-xs font-medium tracking-wider uppercase text-gold-light">Эксклюзивный авто-арт и 4K обои • Баку</span>
+            </div>
+
+            <!-- Главный бренд-заголовок с короной -->
+            <div class="flex flex-col items-center justify-center mb-4">
+                <svg class="w-10 h-10 sm:w-12 sm:h-12 text-gold mb-2 drop-shadow-[0_0_12px_rgba(212,175,55,0.5)]" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2 19h20v2H2v-2zm1.15-9.05L6 13l6-7 6 7 2.85-3.05L22 17H2l1.15-7.05zM12 2a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM3.5 6.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3zm17 0a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/>
+                </svg>
+                <h1 class="font-royal text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-widest gold-text-gradient">
+                    IMPERIAL DESIGN
+                </h1>
+                <div class="flex items-center gap-3 w-48 sm:w-64 mt-1.5">
+                    <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-gold"></div>
+                    <span class="text-[10px] sm:text-xs tracking-[0.4em] text-gray-400 uppercase font-display">STUDIO</span>
+                    <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-gold"></div>
+                </div>
+            </div>
+
+            <!-- Подзаголовок -->
+            <p data-i18n="heroSubtitle" class="max-w-2xl mx-auto text-sm sm:text-lg text-gray-300 leading-relaxed mb-8 px-2">
+                Превращаем ваше авто или автомобиль мечты в произведение искусства. Киношные 4K-обои на телефон и премиальные постеры в стиле Black & Gold от 1 AZN.
+            </p>
+
+            <!-- Кнопки действий -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 max-w-md sm:max-w-none mx-auto">
+                <a href="#catalog" data-i18n="heroCtaPrimary" class="w-full sm:w-auto gold-btn-gradient font-display font-bold text-sm uppercase tracking-wider px-7 py-3.5 rounded-2xl text-center">
+                    Выбрать стиль и заказать
+                </a>
+                <a href="#preview-studio" data-i18n="heroCtaSecondary" class="w-full sm:w-auto bg-graphite hover:bg-white/10 text-white border border-white/15 font-medium text-sm px-6 py-3.5 rounded-2xl transition text-center">
+                    Примеры работ 4K
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КАТАЛОГ УСЛУГ И ПРАЙС ==================== -->
+    <section id="catalog" class="py-12 sm:py-16 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 data-i18n="catalogTitle" class="font-display text-2xl sm:text-3xl font-bold text-white tracking-wide mb-2">
+                Прайс-лист и форматы
+            </h2>
+            <p data-i18n="catalogSubtitle" class="text-sm text-gray-400 max-w-xl mx-auto">
+                Выберите подходящий тариф — от стильных обоев на экран смартфона до эксклюзивного 4K-постера с вашим авто.
+            </p>
+        </div>
+
+        <!-- Сетка из 6 карточек (как на афише бренда) -->
+        <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Карточки генерируются динамически через JS для чистого перевода на RU / EN / AZ -->
+        </div>
+    </section>
+
+    <!-- ==================== ИНТЕРАКТИВНАЯ ВИТРИНА ПРЕДПРОСМОТРА ==================== -->
+    <section id="preview-studio" class="py-12 sm:py-16 px-4 bg-graphite/50 border-y border-white/5">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="text-xs font-semibold uppercase tracking-widest text-gold" data-i18n="showcaseTag">Визуализация стиля</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1" data-i18n="showcaseTitle">Как выглядят готовые работы</h2>
+                <p class="text-sm text-gray-400 mt-2 max-w-lg mx-auto" data-i18n="showcaseDesc">
+                    Переключайте режимы ниже, чтобы оценить детализацию обоев для смартфона и фирменных постеров Black & Gold.
+                </p>
+            </div>
+
+            <!-- Переключатель табов предпросмотра -->
+            <div class="flex flex-wrap justify-center gap-2 mb-8">
+                <button onclick="switchShowcase('vip')" id="tab-vip" class="showcase-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border border-gold bg-gold/20 text-gold">
+                    VIP Wallpaper (4K)
+                </button>
+                <button onclick="switchShowcase('baku')" id="tab-baku" class="showcase-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border border-white/10 bg-cardbg text-gray-300 hover:border-gold/40">
+                    Baku Sunset Edition
+                </button>
+                <button onclick="switchShowcase('poster')" id="tab-poster" class="showcase-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border border-white/10 bg-cardbg text-gray-300 hover:border-gold/40">
+                    Black & Gold Poster
+                </button>
+            </div>
+
+            <!-- Контейнер интерактивного макета -->
+            <div class="bg-cardbg border border-gold/25 rounded-3xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center shadow-2xl">
+                <!-- Визуальный арт-превью (SVG/CSS сцена без внешних битых картинок) -->
+                <div class="flex justify-center">
+                    <div id="showcase-canvas" class="w-full max-w-[280px] aspect-[9/16] rounded-[2rem] border-[4px] border-zinc-800 shadow-[0_0_40px_rgba(212,175,55,0.2)] overflow-hidden relative flex flex-col justify-between p-5 transition-all duration-500 bg-gradient-to-b from-zinc-900 via-black to-zinc-950">
+                        <!-- Динамический контент сцены заполняется JS -->
+                    </div>
+                </div>
+
+                <!-- Описание выбранного стиля и быстрая кнопка заказа -->
+                <div class="space-y-5 text-center md:text-left">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-gold/15 border border-gold/30 text-gold text-xs font-bold" id="showcase-price-badge">
+                        5 AZN • 4K ULTRA HD
+                    </div>
+                    <h3 id="showcase-item-title" class="font-display text-2xl font-bold text-white">
+                        VIP Wallpaper — Шторм и Неон
+                    </h3>
+                    <p id="showcase-item-desc" class="text-sm text-gray-300 leading-relaxed">
+                        Драматичная атмосфера ночного города, молнии, глубокие тени и реалистичные блики на кузове. Идеально адаптировано под экраны iPhone и Android без потери четкости.
+                    </p>
+                    <ul id="showcase-item-bullets" class="space-y-2 text-xs sm:text-sm text-gray-400">
+                        <!-- Список преимуществ -->
+                    </ul>
+                    <div class="pt-2">
+                        <button id="showcase-order-btn" onclick="openOrderModal('vip')" class="w-full sm:w-auto gold-btn-gradient font-display font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-2xl">
+                            Заказать этот стиль
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КАК ЭТО РАБОТАЕТ (3 ШАГА) ==================== -->
+    <section class="py-12 sm:py-16 px-4 max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 data-i18n="stepsTitle" class="font-display text-2xl sm:text-3xl font-bold text-white">Как оформить заказ</h2>
+            <p data-i18n="stepsSubtitle" class="text-sm text-gray-400 mt-1">Всего 3 простых шага прямо с вашего телефона</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Шаг 1 -->
+            <div class="bg-cardbg p-6 rounded-2xl border border-white/10 relative">
+                <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 text-gold font-display font-bold flex items-center justify-center mb-4">1</div>
+                <h3 data-i18n="step1Title" class="font-display font-bold text-base text-white mb-2">Выберите формат</h3>
+                <p data-i18n="step1Desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    Определитесь с тарифом: обои для телефона (1–5 AZN) или эксклюзивный постер (5–7 AZN).
+                </p>
+            </div>
+            <!-- Шаг 2 -->
+            <div class="bg-cardbg p-6 rounded-2xl border border-white/10 relative">
+                <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 text-gold font-display font-bold flex items-center justify-center mb-4">2</div>
+                <h3 data-i18n="step2Title" class="font-display font-bold text-base text-white mb-2">Укажите авто и детали</h3>
+                <p data-i18n="step2Desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    Впишите марку машины, госномер (по желанию) и пожелания по фону (например, ночной Баку или стиль Black & Gold).
+                </p>
+            </div>
+            <!-- Шаг 3 -->
+            <div class="bg-cardbg p-6 rounded-2xl border border-white/10 relative">
+                <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 text-gold font-display font-bold flex items-center justify-center mb-4">3</div>
+                <h3 data-i18n="step3Title" class="font-display font-bold text-base text-white mb-2">Отправьте в Direct</h3>
+                <p data-i18n="step3Desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    Сайт сам сформирует готовый чек заказа — нажмите кнопку и вставьте его в чат @imperial_.design в Instagram.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ФУТЕР ==================== -->
+    <footer class="bg-graphite border-t border-gold/20 py-10 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <svg class="w-7 h-7 text-gold" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2 19h20v2H2v-2zm1.15-9.05L6 13l6-7 6 7 2.85-3.05L22 17H2l1.15-7.05zM12 2a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM3.5 6.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3zm17 0a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/>
+                </svg>
+                <div>
+                    <p class="font-royal font-bold text-base gold-text-gradient tracking-wider">IMPERIAL DESIGN</p>
+                    <p data-i18n="footerTagline" class="text-xs text-gray-400">Автомобильный дизайн • Обои 4K • Постеры</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+                <a href="https://instagram.com/imperial_.design" target="_blank" rel="noopener noreferrer" 
+                   class="gold-btn-gradient px-5 py-2.5 rounded-xl text-xs font-display font-bold uppercase tracking-wider flex items-center gap-2">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>Instagram: @imperial_.design</span>
+                </a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-6 pt-6 border-t border-white/5 text-center text-xs text-gray-500">
+            © 2026 IMPERIAL DESIGN. All rights reserved. Baku, Azerbaijan.
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО ЗАКАЗА ==================== -->
+    <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-cardbg border border-gold/40 rounded-3xl w-full max-w-lg p-6 sm:p-7 relative shadow-[0_0_50px_rgba(0,0,0,0.9)] my-auto">
+            <!-- Кнопка закрыть -->
+            <button onclick="closeOrderModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 text-gray-300 flex items-center justify-center transition">
+                ✕
+            </button>
+
+            <!-- Заголовок модального окна -->
+            <div class="mb-5">
+                <div class="flex items-center gap-2 text-gold text-xs font-semibold uppercase tracking-wider mb-1">
+                    <span>IMPERIAL DESIGN</span>
+                    <span>•</span>
+                    <span data-i18n="modalBadge">Оформление заказа</span>
+                </div>
+                <h3 data-i18n="modalTitle" class="font-display text-xl sm:text-2xl font-bold text-white">Заказать дизайн авто</h3>
+            </div>
+
+            <!-- ФОРМА ЗАКАЗА (Шаг 1: Ввод данных) -->
+            <form id="order-form" onsubmit="handleOrderSubmit(event)" class="space-y-4">
+                <!-- Выбор тарифа -->
+                <div>
+                    <label data-i18n="labelTariff" class="block text-xs font-medium text-gray-300 mb-1.5">Выберите тариф и формат</label>
+                    <select id="order-tariff" onchange="updateModalPrice()" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3.5 py-3 text-sm text-white outline-none transition">
+                        <!-- Опции заполняются через JS -->
+                    </select>
+                </div>
+
+                <!-- Марка и модель авто -->
+                <div>
+                    <label data-i18n="labelCar" class="block text-xs font-medium text-gray-300 mb-1.5">Марка и модель автомобиля *</label>
+                    <input type="text" id="order-car" required data-i18n-placeholder="placeholderCar" placeholder="Например: Mercedes-Benz GLS 450 или BMW M5 F90"
+                           class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3.5 py-3 text-sm text-white placeholder-gray-500 outline-none transition">
+                </div>
+
+                <!-- Госномер авто (опционально) -->
+                <div>
+                    <label data-i18n="labelPlate" class="block text-xs font-medium text-gray-300 mb-1.5">Госномер авто (по желанию)</label>
+                    <input type="text" id="order-plate" data-i18n-placeholder="placeholderPlate" placeholder="Например: 90-AA-001 (если нужно добавить на арт)"
+                           class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3.5 py-3 text-sm text-white placeholder-gray-500 outline-none transition">
+                </div>
+
+                <!-- Пожелания к стилю / фону -->
+                <div>
+                    <label data-i18n="labelWishes" class="block text-xs font-medium text-gray-300 mb-1.5">Пожелания к фону и стилю</label>
+                    <textarea id="order-wishes" rows="2" data-i18n-placeholder="placeholderWishes" placeholder="Ночной Баку, дождь, молнии, стиль Black & Gold или по моему фото..."
+                              class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-gray-500 outline-none transition resize-none"></textarea>
+                </div>
+
+                <!-- Способ связи -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label data-i18n="labelContactType" class="block text-xs font-medium text-gray-300 mb-1.5">Где вам ответить?</label>
+                        <select id="order-contact-type" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3 py-3 text-sm text-white outline-none transition">
+                            <option value="Instagram">Instagram Direct</option>
+                            <option value="WhatsApp">WhatsApp</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label data-i18n="labelContactValue" class="block text-xs font-medium text-gray-300 mb-1.5">Ваш ник или номер *</label>
+                        <input type="text" id="order-contact-value" required data-i18n-placeholder="placeholderContact" placeholder="@username или +994..."
+                               class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3.5 py-3 text-sm text-white placeholder-gray-500 outline-none transition">
+                    </div>
+                </div>
+
+                <!-- Итоговая сумма и кнопка отправки -->
+                <div class="pt-2 border-t border-white/10 flex items-center justify-between">
+                    <div>
+                        <span data-i18n="totalLabel" class="text-xs text-gray-400 block">Итого к оплате:</span>
+                        <span id="modal-total-price" class="font-display text-xl font-extrabold text-gold">5 AZN</span>
+                    </div>
+                    <button type="submit" data-i18n="submitOrderBtn" class="gold-btn-gradient font-display font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-2xl">
+                        Сформировать заказ
+                    </button>
+                </div>
+            </form>
+
+            <!-- ЭКРАН ГОТОВОГО ЧЕКА ЗАКАЗА (Шаг 2: Копирование и переход в Instagram) -->
+            <div id="order-result" class="hidden space-y-4">
+                <div class="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-start gap-3">
+                    <span class="text-emerald-400 text-lg leading-none">✓</span>
+                    <p data-i18n="orderSuccessHint" class="text-xs sm:text-sm text-emerald-200 leading-relaxed">
+                        Заказ сформирован! Нажмите кнопку ниже — текст заказа автоматически скопируется, и откроется чат <b>@imperial_.design</b> в Instagram. Просто вставьте сообщение!
+                    </p>
+                </div>
+
+                <!-- Поле с готовым текстом чека -->
+                <div>
+                    <label data-i18n="receiptLabel" class="block text-xs font-medium text-gray-400 mb-1.5">Текст вашего заказа:</label>
+                    <textarea id="generated-order-text" readonly rows="7"
+                              class="w-full bg-obsidian border border-gold/30 rounded-xl p-3.5 text-xs sm:text-sm text-gray-200 font-mono leading-relaxed outline-none"></textarea>
+                </div>
+
+                <!-- Кнопка: Отправить в Instagram Direct -->
+                <button onclick="sendToInstagramDirect()" class="w-full gold-btn-gradient font-display font-bold text-xs sm:text-sm uppercase tracking-wider py-3.5 px-5 rounded-2xl flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span data-i18n="sendIgBtn">Отправить в Instagram Direct</span>
+                </button>
+
+                <!-- Вторичные кнопки: Скопировать / Изменить -->
+                <div class="grid grid-cols-2 gap-3">
+                    <button onclick="copyOrderTextOnly()" id="copy-only-btn" class="bg-obsidian hover:bg-white/10 border border-white/15 text-gray-200 text-xs font-semibold py-3 px-4 rounded-xl transition">
+                        <span data-i18n="copyBtn">Скопировать текст</span>
+                    </button>
+                    <button onclick="resetOrderFormView()" class="bg-obsidian hover:bg-white/10 border border-white/15 text-gray-400 text-xs font-semibold py-3 px-4 rounded-xl transition">
+                        <span data-i18n="editOrderBtn">← Изменить данные</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Всплывающее уведомление (Toast) вместо alert() -->
+    <div id="toast-notification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 bg-zinc-900 border border-gold text-white px-5 py-3 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.8)] text-xs sm:text-sm font-medium transition-all">
+        <span class="text-gold text-base">★</span>
+        <span id="toast-message">Текст заказа скопирован!</span>
+    </div>
+
+    <!-- ==================== СКРИПТ ЛОГИКИ, ПЕРЕВОДОВ И ЗАКАЗОВ ==================== -->
+    <script>
+        // Текущий язык (по умолчанию русский)
+        let currentLang = 'ru';
+
+        // Полный словарь переводов (RU / EN / AZ)
+        const translations = {
+            ru: {
+                heroBadge: "Эксклюзивный авто-арт и 4K обои • Баку",
+                heroSubtitle: "Превращаем ваше авто или автомобиль мечты в произведение искусства. Киношные 4K-обои на телефон и премиальные постеры в стиле Black & Gold от 1 AZN.",
+                heroCtaPrimary: "Выбрать стиль и заказать",
+                heroCtaSecondary: "Примеры работ 4K",
+                catalogTitle: "Прайс-лист и форматы",
+                catalogSubtitle: "Выберите подходящий тариф — от стильных обоев на экран смартфона до эксклюзивного 4K-постера с вашим авто.",
+                popularBadge: "ХИТ ПРОДАЖ",
+                orderBtn: "Заказать",
+                showcaseTag: "Визуализация стиля",
+                showcaseTitle: "Как выглядят готовые работы",
+                showcaseDesc: "Переключайте режимы ниже, чтобы оценить детализацию обоев для смартфона и фирменных постеров Black & Gold.",
+                showcaseOrderBtn: "Заказать этот стиль",
+                stepsTitle: "Как оформить заказ",
+                stepsSubtitle: "Всего 3 простых шага прямо с вашего телефона",
+                step1Title: "Выберите формат",
+                step1Desc: "Определитесь с тарифом: обои для телефона (1–5 AZN) или эксклюзивный постер (5–7 AZN).",
+                step2Title: "Укажите авто и детали",
+                step2Desc: "Впишите марку машины, госномер (по желанию) и пожелания по фону (например, ночной Баку или стиль Black & Gold).",
+                step3Title: "Отправьте в Direct",
+                step3Desc: "Сайт сам сформирует готовый чек заказа — нажмите кнопку и вставьте его в чат @imperial_.design в Instagram.",
+                footerTagline: "Автомобильный дизайн • Обои 4K • Постеры",
+                modalBadge: "Оформление заказа",
+                modalTitle: "Заказать дизайн авто",
+                labelTariff: "Выберите тариф и формат",
+                labelCar: "Марка и модель автомобиля *",
+                placeholderCar: "Например: Mercedes-Benz GLS 450 или BMW M5 F90",
+                labelPlate: "Госномер авто (по желанию)",
+                placeholderPlate: "Например: 90-AA-001 (если нужно добавить на арт)",
+                labelWishes: "Пожелания к фону и стилю",
+                placeholderWishes: "Ночной Баку, дождь, молнии, стиль Black & Gold или по моему фото...",
+                labelContactType: "Где вам ответить?",
+                labelContactValue: "Ваш ник или номер *",
+                placeholderContact: "@username или +994...",
+                totalLabel: "Итого к оплате:",
+                submitOrderBtn: "Сформировать заказ",
+                orderSuccessHint: "Заказ сформирован! Нажмите кнопку ниже — текст заказа автоматически скопируется, и откроется чат @imperial_.design в Instagram. Просто вставьте сообщение!",
+                receiptLabel: "Текст вашего заказа:",
+                sendIgBtn: "Отправить в Instagram Direct",
+                copyBtn: "Скопировать текст",
+                copiedBtn: "✓ Скопировано!",
+                editOrderBtn: "← Изменить данные",
+                toastCopied: "Текст заказа скопирован! Вставьте его в Direct @imperial_.design",
+                receiptHeader: "👑 НОВЫЙ ЗАКАЗ — IMPERIAL DESIGN",
+                receiptTariff: "Тариф",
+                receiptPrice: "Стоимость",
+                receiptCar: "Автомобиль",
+                receiptPlate: "Госномер",
+                receiptWishes: "Пожелания",
+                receiptContact: "Связь",
+                receiptNone: "Не указано"
+            },
+            en: {
+                heroBadge: "Exclusive Auto Art & 4K Wallpapers • Baku",
+                heroSubtitle: "Turning your car or dream ride into a masterpiece. Cinematic 4K phone wallpapers and luxury Black & Gold posters starting from 1 AZN.",
+                heroCtaPrimary: "Choose Style & Order",
+                heroCtaSecondary: "4K Showcase",
+                catalogTitle: "Pricing & Formats",
+                catalogSubtitle: "Select your tier — from clean HD smartphone wallpapers to bespoke 4K posters featuring your car.",
+                popularBadge: "POPULAR",
+                orderBtn: "Order Now",
+                showcaseTag: "Style Preview",
+                showcaseTitle: "See How Your Art Will Look",
+                showcaseDesc: "Switch between modes below to inspect smartphone wallpaper framing and signature Black & Gold posters.",
+                showcaseOrderBtn: "Order This Style",
+                stepsTitle: "How It Works",
+                stepsSubtitle: "Just 3 simple steps right from your phone",
+                step1Title: "Choose Your Format",
+                step1Desc: "Pick a package: smartphone wallpapers (1–5 AZN) or custom automotive posters (5–7 AZN).",
+                step2Title: "Enter Car & Details",
+                step2Desc: "Type your car model, license plate (optional), and background preferences (e.g., Night Baku or Black & Gold).",
+                step3Title: "Send via Direct",
+                step3Desc: "We generate a clean order summary — tap the button and paste it directly into @imperial_.design Instagram DM.",
+                footerTagline: "Automotive Design • 4K Wallpapers • Posters",
+                modalBadge: "Order Checkout",
+                modalTitle: "Order Custom Auto Design",
+                labelTariff: "Select Package & Format",
+                labelCar: "Car Make & Model *",
+                placeholderCar: "e.g. Mercedes-Benz GLS 450 or BMW M5 F90",
+                labelPlate: "License Plate (optional)",
+                placeholderPlate: "e.g. 90-AA-001 (if you want it on the artwork)",
+                labelWishes: "Style & Background Preferences",
+                placeholderWishes: "Night Baku, rain, lightning, Black & Gold theme, or from my photo...",
+                labelContactType: "Preferred Contact",
+                labelContactValue: "Your Username or Phone *",
+                placeholderContact: "@username or +994...",
+                totalLabel: "Total Price:",
+                submitOrderBtn: "Generate Order",
+                orderSuccessHint: "Order ready! Tap the button below — your order text will be copied automatically and @imperial_.design Instagram chat will open. Just paste it!",
+                receiptLabel: "Your Order Summary:",
+                sendIgBtn: "Send to Instagram Direct",
+                copyBtn: "Copy Order Text",
+                copiedBtn: "✓ Copied!",
+                editOrderBtn: "← Edit Details",
+                toastCopied: "Order text copied! Paste it into @imperial_.design Direct",
+                receiptHeader: "👑 NEW ORDER — IMPERIAL DESIGN",
+                receiptTariff: "Package",
+                receiptPrice: "Price",
+                receiptCar: "Vehicle",
+                receiptPlate: "Plate",
+                receiptWishes: "Preferences",
+                receiptContact: "Contact",
+                receiptNone: "Not specified"
+            },
+            az: {
+                heroBadge: "Eksklüziv Avto-Art və 4K Divar Kağızları • Bakı",
+                heroSubtitle: "Avtomobilinizi və ya xəyalınızdakı modeli sənət əsərinə çeviririk. Telefon üçün kinematoqrafik 4K divar kağızları və Black & Gold posterlər 1 AZN-dən.",
+                heroCtaPrimary: "Stil seç və sifariş et",
+                heroCtaSecondary: "4K Nümunələr",
+                catalogTitle: "Qiymətlər və Formatlar",
+                catalogSubtitle: "Özünüzə uyğun paketi seçin — sadə HD telefon divar kağızlarından avtomobilinizə özəl 4K posterlərə qədər.",
+                popularBadge: "ƏN ÇOX SEÇİLƏN",
+                orderBtn: "Sifariş et",
+                showcaseTag: "Stil Önizləməsi",
+                showcaseTitle: "Hazır işlər necə görünür",
+                showcaseDesc: "Telefon divar kağızlarını və özəl Black & Gold posterləri qiymətləndirmək üçün aşağıdakı rejimləri dəyişin.",
+                showcaseOrderBtn: "Bu stili sifariş et",
+                stepsTitle: "Necə sifariş etmək olar",
+                stepsSubtitle: "Birbaşa telefonunuzdan cəmi 3 sadə addım",
+                step1Title: "Formatı seçin",
+                step1Desc: "Tarifi müəyyənləşdirin: telefon üçün divar kağızı (1–5 AZN) və ya eksklüziv poster (5–7 AZN).",
+                step2Title: "Avtomobil və detalları yazın",
+                step2Desc: "Avtomobilin markasını, dövlət nömrəsini (istəyə bağlı) və fon istəklərini (məsələn, Gecə Bakısı və ya Black & Gold) qeyd edin.",
+                step3Title: "Direct-ə göndərin",
+                step3Desc: "Sayt hazır sifariş mətnini yaradacaq — düyməni basın və Instagram-da @imperial_.design mesaj bölməsinə yapışdırın.",
+                footerTagline: "Avtomobil Dizaynı • 4K Divar Kağızları • Posterlər",
+                modalBadge: "Sifarişin rəsmiləşdirilməsi",
+                modalTitle: "Avto dizayn sifariş et",
+                labelTariff: "Tarif və formatı seçin",
+                labelCar: "Avtomobilin marka və modeli *",
+                placeholderCar: "Məsələn: Mercedes-Benz GLS 450 və ya BMW M5 F90",
+                labelPlate: "Dövlət nömrəsi (istəyə bağlı)",
+                placeholderPlate: "Məsələn: 90-AA-001 (dizayna əlavə olunmasını istəyirsinizsə)",
+                labelWishes: "Fon və stil üzrə istəkləriniz",
+                placeholderWishes: "Gecə Bakısı, yağış, şimşək, Black & Gold stili və ya öz şəklimlə...",
+                labelContactType: "Haradan cavab yazaq?",
+                labelContactValue: "İstifadəçi adınız və ya nömrəniz *",
+                placeholderContact: "@username və ya +994...",
+                totalLabel: "Ödəniləcək məbləğ:",
+                submitOrderBtn: "Sifarişi yarat",
+                orderSuccessHint: "Sifariş hazırdır! Aşağıdakı düyməni basın — sifariş mətni avtomatik kopyalanacaq və Instagram-da @imperial_.design səhifəsi açılacaq. Sadəcə mesajı yapışdırın!",
+                receiptLabel: "Sifariş mətniniz:",
+                sendIgBtn: "Instagram Direct-ə göndər",
+                copyBtn: "Mətni kopyala",
+                copiedBtn: "✓ Kopyalandı!",
+                editOrderBtn: "← Məlumatları dəyiş",
+                toastCopied: "Sifariş mətni kopyalandı! @imperial_.design Direct-ə yapışdırın",
+                receiptHeader: "👑 YENİ SİFARİŞ — IMPERIAL DESIGN",
+                receiptTariff: "Tarif",
+                receiptPrice: "Qiymət",
+                receiptCar: "Avtomobil",
+                receiptPlate: "Nömrə",
+                receiptWishes: "İstəklər",
+                receiptContact: "Əlaqə",
+                receiptNone: "Qeyd olunmayıb"
+            }
+        };
+
+        // Каталог из 6 услуг строго по прайсу бренда IMPERIAL DESIGN
+        const catalogItems = [
+            {
+                id: 'standard',
+                price: '1 AZN',
+                popular: false,
+                type: 'wallpaper',
+                theme: 'sunset',
+                title: {
+                    ru: 'Обычные обои',
+                    en: 'Standard Wallpaper',
+                    az: 'Sadə divar kağızı'
+                },
+                features: {
+                    ru: [
+                        'Простые качественные обои',
+                        'Формат для телефона (HD)',
+                        'Быстрая подготовка'
+                    ],
+                    en: [
+                        'Clean high-quality wallpaper',
+                        'Smartphone screen format (HD)',
+                        'Fast turnaround'
+                    ],
+                    az: [
+                        'Sadə keyfiyyətli divar kağızı',
+                        'Telefon ekranı formatı (HD)',
+                        'Sürətli hazırlanma'
+                    ]
+                }
+            },
+            {
+                id: 'premium',
+                price: '3 AZN',
+                popular: false,
+                type: 'wallpaper',
+                theme: 'night',
+                title: {
+                    ru: 'Premium Wallpaper',
+                    en: 'Premium Wallpaper',
+                    az: 'Premium Wallpaper'
+                },
+                features: {
+                    ru: [
+                        'Улучшенные обои',
+                        'Более высокое качество (Full HD)',
+                        'Стильная обработка и цветокоррекция'
+                    ],
+                    en: [
+                        'Enhanced automotive wallpaper',
+                        'Higher resolution quality (Full HD)',
+                        'Stylish retouching & color grading'
+                    ],
+                    az: [
+                        'Təkmilləşdirilmiş divar kağızı',
+                        'Daha yüksək keyfiyyət (Full HD)',
+                        'Zövqlü işlənmə və rəng korreksiyası'
+                    ]
+                }
+            },
+            {
+                id: 'vip',
+                price: '5 AZN',
+                popular: true,
+                type: 'wallpaper',
+                theme: 'storm',
+                title: {
+                    ru: 'VIP Wallpaper',
+                    en: 'VIP Wallpaper',
+                    az: 'VIP Wallpaper'
+                },
+                features: {
+                    ru: [
+                        'Эксклюзивные обои',
+                        'Максимальное качество (4K)',
+                        'Киношный стиль',
+                        'Уникальные ракурсы и эффекты'
+                    ],
+                    en: [
+                        'Exclusive custom wallpaper',
+                        'Maximum ultra-sharp quality (4K)',
+                        'Cinematic atmosphere & lighting',
+                        'Unique camera angles & VFX'
+                    ],
+                    az: [
+                        'Eksklüziv divar kağızı',
+                        'Maksimum keyfiyyət (4K)',
+                        'Kinematoqrafik stil',
+                        'Unikal rakurslar və effektlər'
+                    ]
+                }
+            },
+            {
+                id: 'autoposter',
+                price: '5 AZN',
+                popular: false,
+                type: 'poster',
+                theme: 'baku-poster',
+                title: {
+                    ru: 'Автопостер',
+                    en: 'Auto Poster',
+                    az: 'Avtoposter'
+                },
+                features: {
+                    ru: [
+                        'Постер с твоим авто или любимой моделью',
+                        'Стильный дизайн и композиция',
+                        'Готов для публикации и печати'
+                    ],
+                    en: [
+                        'Poster with your car or dream model',
+                        'Stylish typography & composition',
+                        'Ready for social media & print'
+                    ],
+                    az: [
+                        'Öz avtomobiliniz və ya sevimli modellə poster',
+                        'Zövqlü dizayn və kompozisiya',
+                        'Paylaşım və çap üçün tam hazır'
+                    ]
+                }
+            },
+            {
+                id: 'blackgold',
+                price: '6 AZN',
+                popular: false,
+                type: 'poster',
+                theme: 'gold-poster',
+                title: {
+                    ru: 'Black & Gold Poster',
+                    en: 'Black & Gold Poster',
+                    az: 'Black & Gold Poster'
+                },
+                features: {
+                    ru: [
+                        'Премиум-стиль Black & Gold',
+                        'Элегантные золотые акценты',
+                        'Высокое качество (4K)',
+                        'Идеален для соцсетей и рекламы'
+                    ],
+                    en: [
+                        'Signature Black & Gold luxury style',
+                        'Elegant metallic gold accents',
+                        'Ultra-high resolution (4K)',
+                        'Ideal for Instagram & promo'
+                    ],
+                    az: [
+                        'Premium Black & Gold stili',
+                        'Zərif qızılı aksentlər',
+                        'Yüksək keyfiyyət (4K)',
+                        'Sosial şəbəkələr və reklam üçün ideal'
+                    ]
+                }
+            },
+            {
+                id: 'custom',
+                price: '7 AZN',
+                popular: false,
+                type: 'custom',
+                theme: 'mystery',
+                title: {
+                    ru: 'Индивидуальный дизайн',
+                    en: 'Custom Design',
+                    az: 'Fərdi dizayn'
+                },
+                features: {
+                    ru: [
+                        'Полностью под твой запрос',
+                        'Любая машина, стиль и идея',
+                        'Уникальный и эксклюзивный дизайн',
+                        'Профессиональная обработка (4K)'
+                    ],
+                    en: [
+                        '100% tailored to your vision',
+                        'Any car, atmosphere & concept',
+                        'One-of-a-kind exclusive artwork',
+                        'Pro-level 4K post-production'
+                    ],
+                    az: [
+                        'Tamamilə sizin istəyinizə uyğun',
+                        'İstənilən avtomobil, stil və ideya',
+                        'Unikal və eksklüziv dizayn',
+                        'Peşəkar 4K işlənmə'
+                    ]
+                }
+            }
+        ];
+
+        // Данные для интерактивного шоукейса
+        const showcaseData = {
+            vip: {
+                id: 'vip',
+                price: '5 AZN • 4K ULTRA HD',
+                title: {
+                    ru: 'VIP Wallpaper — Шторм и Неон',
+                    en: 'VIP Wallpaper — Storm & Neon',
+                    az: 'VIP Wallpaper — Fırtına və Neon'
+                },
+                desc: {
+                    ru: 'Драматичная атмосфера ночного города, молнии, глубокие тени и реалистичные блики на кузове. Идеально адаптировано под экраны iPhone и Android без потери четкости.',
+                    en: 'Dramatic midnight city atmosphere, lightning strikes, deep shadows, and realistic reflections. Tailored for iPhone & Android lock screens in crisp 4K.',
+                    az: 'Gecə şəhərinin dramatik atmosferi, şimşəklər, dərin kölgələr və kuzov üzərində real parıltılar. iPhone və Android ekranları üçün 4K formatında.'
+                },
+                bullets: {
+                    ru: ['Разрешение 4K (2160×3840)', 'Адаптация под виджеты и часы экрана блокировки', 'Срок готовности: в день заказа'],
+                    en: ['4K Resolution (2160×3840)', 'Optimized around lock-screen clock & widgets', 'Same-day delivery in Direct'],
+                    az: ['4K keyfiyyət (2160×3840)', 'Kilid ekranı saatı və vidcetlərinə uyğunlaşdırılmış', 'Sifariş günü hazır olur']
+                }
+            },
+            baku: {
+                id: 'autoposter',
+                price: '5 AZN • BAKU EDITION',
+                title: {
+                    ru: 'Baku Sunset — Пламенные Башни',
+                    en: 'Baku Sunset — Flame Towers',
+                    az: 'Baku Sunset — Alov Qüllələri'
+                },
+                desc: {
+                    ru: 'Ваше авто на фоне золотого заката и легендарных Flame Towers в Баку с отражением на мокром асфальте. Эффектный кадр для сторис, поста или обоев.',
+                    en: 'Your vehicle set against a golden sunset and Baku’s iconic Flame Towers with wet-asphalt reflections. Made to stand out on Instagram.',
+                    az: 'Avtomobiliniz qızılı qürub və Bakının əfsanəvi Alov Qüllələri fonunda, yaş asfalt əksi ilə. Instagram və divar kağızı üçün möhtəşəm kadr.'
+                },
+                bullets: {
+                    ru: ['Реалистичная цветокоррекция заката', 'Можно добавить ваш госномер', 'Формат для ленты Instagram и печати'],
+                    en: ['Realistic golden-hour color grading', 'Custom license plate integration available', 'Ready for Instagram feed & high-res print'],
+                    az: ['Real qürub rəng korreksiyası', 'Dövlət nömrənizi əlavə etmək mümkündür', 'Instagram və çap üçün hazır format']
+                }
+            },
+            poster: {
+                id: 'blackgold',
+                price: '6 AZN • SIGNATURE SERIES',
+                title: {
+                    ru: 'Black & Gold Poster — Премиум',
+                    en: 'Black & Gold Poster — Luxury',
+                    az: 'Black & Gold Poster — Premium'
+                },
+                desc: {
+                    ru: 'Фирменный стиль студии IMPERIAL DESIGN: глубокий черный фон, золотые лучи софитов, эмблема марки и королевская подача вашего автомобиля.',
+                    en: 'The signature IMPERIAL DESIGN aesthetic: obsidian backdrop, golden spotlight beams, brand crest, and a royal presentation of your car.',
+                    az: 'IMPERIAL DESIGN studiyasının imza stili: dərin qara fon, qızılı işıq şüaları, marka emblemi və avtomobilinizin kral təqdimatı.'
+                },
+                bullets: {
+                    ru: ['Фирменная золотая графика 4K', 'Подходит для автосалонов, детейлинга и личного архива', 'Максимальная детализация кузова'],
+                    en: ['Signature 4K gold lighting graphics', 'Great for detailing studios, dealerships & enthusiasts', 'Maximum bodywork clarity'],
+                    az: ['İmza 4K qızılı qrafika', 'Avtosalonlar, deteylinq və şəxsi arxiv üçün ideal', 'Kuzovun maksimum detallığı']
+                }
+            }
+        };
+
+        let activeShowcaseKey = 'vip';
+
+        // Генерация мини-превью SVG/CSS внутри карточек каталога (стильно и без битых ссылок)
+        function getCardArtSVG(theme) {
+            if (theme === 'sunset') {
+                return `
+                <div class="w-24 h-40 rounded-2xl border-2 border-zinc-700 bg-gradient-to-b from-amber-900/60 via-zinc-900 to-black p-2 flex flex-col justify-between relative overflow-hidden shrink-0 shadow-lg">
+                    <div class="text-[7px] text-amber-200/80 text-center font-mono">09:41</div>
+                    <!-- Силуэт Баку и авто -->
+                    <svg viewBox="0 0 100 120" class="w-full h-full">
+                        <defs>
+                            <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.7"/>
+                                <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="45" r="28" fill="url(#sunGrad)"/>
+                        <!-- Башни -->
+                        <path d="M35 65 Q38 30 42 20 Q45 35 44 65 Z" fill="#18181B"/>
+                        <path d="M46 65 Q50 25 54 15 Q57 35 55 65 Z" fill="#27272A"/>
+                        <path d="M57 65 Q60 35 63 25 Q66 40 64 65 Z" fill="#18181B"/>
+                        <!-- Силуэт внедорожника -->
+                        <rect x="20" y="68" width="60" height="22" rx="5" fill="#09090B" stroke="#D4AF37" stroke-width="1"/>
+                        <circle cx="32" cy="84" r="5" fill="#D4AF37"/>
+                        <circle cx="68" cy="84" r="5" fill="#D4AF37"/>
+                    </svg>
+                    <div class="text-[6px] tracking-widest text-gold text-center font-royal">IMPERIAL</div>
+                </div>`;
+            }
+            if (theme === 'night') {
+                return `
+                <div class="w-24 h-40 rounded-2xl border-2 border-zinc-700 bg-gradient-to-b from-slate-900 via-zinc-950 to-black p-2 flex flex-col justify-between relative overflow-hidden shrink-0 shadow-lg">
+                    <div class="text-[7px] text-gray-400 text-center font-mono">09:41</div>
+                    <svg viewBox="0 0 100 120" class="w-full h-full">
+                        <circle cx="50" cy="40" r="25" fill="#D4AF37" fill-opacity="0.15"/>
+                        <polygon points="50,15 43,45 57,45" fill="#D4AF37" fill-opacity="0.4"/>
+                        <!-- Седан -->
+                        <path d="M18 75 L28 60 L72 60 L82 75 L82 88 L18 88 Z" fill="#111" stroke="#E5E7EB" stroke-width="1"/>
+                        <circle cx="30" cy="78" r="3.5" fill="#FDE68A"/>
+                        <circle cx="70" cy="78" r="3.5" fill="#FDE68A"/>
+                    </svg>
+                    <div class="text-[6px] tracking-widest text-gold text-center font-royal">PREMIUM</div>
+                </div>`;
+            }
+            if (theme === 'storm') {
+                return `
+                <div class="w-24 h-40 rounded-2xl border-2 border-gold/70 bg-gradient-to-b from-zinc-800 via-black to-black p-2 flex flex-col justify-between relative overflow-hidden shrink-0 shadow-[0_0_20px_rgba(212,175,55,0.25)]">
+                    <div class="text-[7px] text-gold text-center font-mono">4K VIP</div>
+                    <svg viewBox="0 0 100 120" class="w-full h-full">
+                        <!-- Молния -->
+                        <polyline points="55,10 42,38 54,38 40,65" fill="none" stroke="#FDE68A" stroke-width="2"/>
+                        <!-- Гелик / SUV -->
+                        <rect x="22" y="64" width="56" height="26" rx="4" fill="#09090B" stroke="#D4AF37" stroke-width="1.3"/>
+                        <circle cx="31" cy="79" r="4.5" fill="#FFF" stroke="#D4AF37" stroke-width="1"/>
+                        <circle cx="69" cy="79" r="4.5" fill="#FFF" stroke="#D4AF37" stroke-width="1"/>
+                        <rect x="42" y="75" width="16" height="8" rx="1.5" fill="#D4AF37" fill-opacity="0.3"/>
+                    </svg>
+                    <div class="text-[6px] tracking-widest text-gold text-center font-royal">VIP 4K</div>
+                </div>`;
+            }
+            if (theme === 'baku-poster') {
+                return `
+                <div class="w-28 h-36 rounded-xl border border-gold/40 bg-gradient-to-b from-amber-800/40 via-zinc-900 to-black p-2.5 flex flex-col justify-between items-center shrink-0 shadow-lg">
+                    <span class="text-[7px] tracking-widest text-gray-300 uppercase font-display">GLS 450</span>
+                    <svg viewBox="0 0 100 80" class="w-full h-full">
+                        <circle cx="50" cy="35" r="24" fill="#F59E0B" fill-opacity="0.25"/>
+                        <rect x="18" y="42" width="64" height="22" rx="4" fill="#0A0A0C" stroke="#D4AF37" stroke-width="1.2"/>
+                        <circle cx="30" cy="55" r="4" fill="#FDE68A"/>
+                        <circle cx="70" cy="55" r="4" fill="#FDE68A"/>
+                    </svg>
+                    <span class="text-[6px] text-gold font-royal tracking-widest">IMPERIAL DESIGN</span>
+                </div>`;
+            }
+            if (theme === 'gold-poster') {
+                return `
+                <div class="w-28 h-36 rounded-xl border border-gold bg-gradient-to-tr from-black via-amber-950/50 to-amber-700/30 p-2.5 flex flex-col justify-between items-center shrink-0 shadow-[0_0_20px_rgba(212,175,55,0.2)]">
+                    <span class="text-[7px] tracking-widest text-gold font-bold uppercase">BLACK & GOLD</span>
+                    <svg viewBox="0 0 100 80" class="w-full h-full">
+                        <line x1="10" y1="5" x2="50" y2="55" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+                        <line x1="90" y1="5" x2="50" y2="55" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+                        <rect x="16" y="40" width="68" height="24" rx="5" fill="#0A0A0C" stroke="#F3E5AB" stroke-width="1.4"/>
+                        <circle cx="29" cy="54" r="4.5" fill="#D4AF37"/>
+                        <circle cx="71" cy="54" r="4.5" fill="#D4AF37"/>
+                    </svg>
+                    <span class="text-[6px] text-gold-light font-royal tracking-widest">4K EDITION</span>
+                </div>`;
+            }
+            // Custom / Mystery cover
+            return `
+            <div class="w-28 h-36 rounded-xl border border-gold/50 bg-gradient-to-b from-zinc-900 to-black p-2.5 flex flex-col justify-between items-center shrink-0 shadow-lg">
+                <span class="text-[7px] tracking-wider text-gold font-display font-bold uppercase">YOUR PROJECT</span>
+                <svg viewBox="0 0 100 80" class="w-full h-full">
+                    <!-- Авто под золотым шелковым покрывалом -->
+                    <path d="M12 62 Q22 36 50 34 Q78 36 88 62 Z" fill="#18181B" stroke="#D4AF37" stroke-width="1.3"/>
+                    <path d="M25 58 Q50 45 75 58" fill="none" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1"/>
+                    <path d="M44 22 L47 27 L50 21 L53 27 L56 22 L55 29 L45 29 Z" fill="#D4AF37"/>
+                </svg>
+                <span class="text-[6px] text-gray-400 font-royal tracking-widest">CUSTOM 4K</span>
+            </div>`;
+        }
+
+        // Отрисовка каталога услуг на текущем языке
+        function renderCatalog() {
+            const grid = document.getElementById('products-grid');
+            const t = translations[currentLang];
+            grid.innerHTML = '';
+
+            catalogItems.forEach(item => {
+                const card = document.createElement('div');
+                card.className = `bg-cardbg rounded-3xl p-5 sm:p-6 flex flex-col justify-between relative gold-border-glow ${item.popular ? 'ring-1 ring-gold/60 bg-gradient-to-b from-cardbg to-amber-950/15' : ''}`;
+
+                const popularTag = item.popular 
+                    ? `<div class="absolute -top-3 left-6 bg-gold text-obsidian text-[10px] font-display font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full shadow-md">${t.popularBadge}</div>` 
+                    : '';
+
+                const featuresHTML = item.features[currentLang].map(feat => `
+                    <li class="flex items-start gap-2 text-xs sm:text-[13px] text-gray-300 leading-snug">
+                        <span class="text-gold font-bold mt-0.5">✓</span>
+                        <span>${feat}</span>
+                    </li>
+                `).join('');
+
+                card.innerHTML = `
+                    ${popularTag}
+                    <div>
+                        <!-- Верхняя строка: Название и золотой бейдж цены -->
+                        <div class="flex items-start justify-between gap-2 mb-4">
+                            <h3 class="font-display font-bold text-base sm:text-lg text-white leading-tight">
+                                ${item.title[currentLang]}
+                            </h3>
+                            <span class="gold-btn-gradient font-display font-extrabold text-xs sm:text-sm px-3 py-1 rounded-xl shrink-0">
+                                ${item.price}
+                            </span>
+                        </div>
+
+                        <!-- Превью макета + список преимуществ -->
+                        <div class="flex items-center gap-4 mb-5">
+                            ${getCardArtSVG(item.theme)}
+                            <ul class="space-y-2.5 flex-1">
+                                ${featuresHTML}
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Кнопка заказа -->
+                    <button onclick="openOrderModal('${item.id}')" 
+                            class="w-full py-3 px-4 rounded-2xl font-display font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 ${item.popular ? 'gold-btn-gradient' : 'bg-obsidian hover:bg-gold hover:text-obsidian text-gold border border-gold/40'}">
+                        <span>${t.orderBtn}</span>
+                        <span>→</span>
+                    </button>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Отрисовка интерактивного шоукейса
+        function renderShowcase() {
+            const data = showcaseData[activeShowcaseKey];
+            const t = translations[currentLang];
+
+            document.getElementById('showcase-price-badge').textContent = data.price;
+            document.getElementById('showcase-item-title').textContent = data.title[currentLang];
+            document.getElementById('showcase-item-desc').textContent = data.desc[currentLang];
+            document.getElementById('showcase-order-btn').textContent = t.showcaseOrderBtn;
+            document.getElementById('showcase-order-btn').setAttribute('onclick', `openOrderModal('${data.id}')`);
+
+            const bulletsEl = document.getElementById('showcase-item-bullets');
+            bulletsEl.innerHTML = data.bullets[currentLang].map(b => `
+                <li class="flex items-center justify-center md:justify-start gap-2">
+                    <span class="text-gold">✦</span>
+                    <span>${b}</span>
+                </li>
+            `).join('');
+
+            // Визуальный арт внутри телефона/постера шоукейса
+            const canvas = document.getElementById('showcase-canvas');
+            if (activeShowcaseKey === 'vip') {
+                canvas.className = "w-full max-w-[270px] aspect-[9/16] rounded-[2.2rem] border-[4px] border-zinc-700 shadow-[0_0_45px_rgba(212,175,55,0.28)] overflow-hidden relative flex flex-col justify-between p-5 transition-all duration-500 bg-gradient-to-b from-slate-900 via-black to-zinc-950";
+                canvas.innerHTML = `
+                    <div class="text-center z-10 pt-2">
+                        <div class="text-3xl font-light text-white/90 tracking-tight font-display">07:13</div>
+                        <div class="text-[10px] text-gold uppercase tracking-widest mt-0.5">IMPERIAL VIP 4K</div>
+                    </div>
+                    <svg viewBox="0 0 200 220" class="w-full h-auto my-auto z-10">
+                        <polyline points="115,10 85,75 110,75 80,140" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="100" cy="145" r="55" fill="#D4AF37" fill-opacity="0.12"/>
+                        <!-- Детализированный силуэт G-Class спереди -->
+                        <rect x="42" y="115" width="116" height="58" rx="10" fill="#0D0D10" stroke="#D4AF37" stroke-width="2"/>
+                        <rect x="52" y="92" width="96" height="26" rx="6" fill="#141418" stroke="#D4AF37" stroke-width="1.5"/>
+                        <!-- Фары -->
+                        <circle cx="62" cy="144" r="10" fill="#0A0A0C" stroke="#FFF" stroke-width="2.5"/>
+                        <circle cx="138" cy="144" r="10" fill="#0A0A0C" stroke="#FFF" stroke-width="2.5"/>
+                        <!-- Решетка радиатора -->
+                        <rect x="80" y="136" width="40" height="16" rx="3" fill="#18181D" stroke="#D4AF37" stroke-width="1.2"/>
+                        <circle cx="100" cy="144" r="5" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+                        <!-- Номер -->
+                        <rect x="82" y="158" width="36" height="9" rx="2" fill="#F5F5F7"/>
+                        <text x="100" y="165" font-size="6" font-weight="bold" fill="#0A0A0C" text-anchor="middle">90-AA-001</text>
+                    </svg>
+                    <div class="text-center z-10 pb-1">
+                        <span class="font-royal text-xs tracking-[0.25em] gold-text-gradient font-bold">IMPERIAL DESIGN</span>
+                    </div>
+                `;
+            } else if (activeShowcaseKey === 'baku') {
+                canvas.className = "w-full max-w-[270px] aspect-[9/16] rounded-[2.2rem] border-[4px] border-amber-700/60 shadow-[0_0_45px_rgba(245,158,11,0.25)] overflow-hidden relative flex flex-col justify-between p-5 transition-all duration-500 bg-gradient-to-b from-amber-900/70 via-zinc-950 to-black";
+                canvas.innerHTML = `
+                    <div class="text-center z-10 pt-2">
+                        <div class="text-[10px] text-amber-200/80 tracking-[0.3em] uppercase">MERCEDES-BENZ</div>
+                        <div class="text-lg font-display font-extrabold text-white tracking-wider">GLS 450</div>
+                    </div>
+                    <svg viewBox="0 0 200 220" class="w-full h-auto my-auto z-10">
+                        <circle cx="100" cy="95" r="65" fill="#F59E0B" fill-opacity="0.25"/>
+                        <!-- Flame Towers Baku -->
+                        <path d="M62 135 Q68 55 78 32 Q86 65 82 135 Z" fill="#1C1917" stroke="#F59E0B" stroke-width="0.8"/>
+                        <path d="M88 135 Q98 40 108 18 Q116 60 110 135 Z" fill="#292524" stroke="#F59E0B" stroke-width="0.8"/>
+                        <path d="M115 135 Q124 60 132 40 Q138 75 134 135 Z" fill="#1C1917" stroke="#F59E0B" stroke-width="0.8"/>
+                        <!-- Силуэт авто в профиль 3/4 -->
+                        <path d="M25 148 L45 122 L145 122 L175 145 L175 168 L25 168 Z" fill="#0A0A0C" stroke="#D4AF37" stroke-width="2"/>
+                        <circle cx="55" cy="168" r="14" fill="#111" stroke="#D4AF37" stroke-width="2"/>
+                        <circle cx="145" cy="168" r="14" fill="#111" stroke="#D4AF37" stroke-width="2"/>
+                    </svg>
+                    <div class="text-center z-10 pb-1">
+                        <span class="font-royal text-xs tracking-[0.25em] gold-text-gradient font-bold">BAKU EDITION</span>
+                    </div>
+                `;
+            } else {
+                canvas.className = "w-full max-w-[270px] aspect-[4/5] rounded-2xl border-[2px] border-gold shadow-[0_0_50px_rgba(212,175,55,0.35)] overflow-hidden relative flex flex-col justify-between p-5 transition-all duration-500 bg-gradient-to-tr from-black via-zinc-900 to-amber-900/40";
+                canvas.innerHTML = `
+                    <div class="text-center z-10">
+                        <svg class="w-6 h-6 text-gold mx-auto mb-1" viewBox="0 0 24 24" fill="currentColor"><path d="M2 19h20v2H2v-2zm1.15-9.05L6 13l6-7 6 7 2.85-3.05L22 17H2l1.15-7.05z"/></svg>
+                        <div class="text-[9px] text-gold-light tracking-[0.35em] uppercase">LIMITED POSTER</div>
+                        <div class="text-base font-display font-extrabold gold-text-gradient tracking-wider">BLACK & GOLD</div>
+                    </div>
+                    <svg viewBox="0 0 200 160" class="w-full h-auto my-auto z-10">
+                        <line x1="10" y1="0" x2="100" y2="120" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="3"/>
+                        <line x1="190" y1="0" x2="100" y2="120" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="3"/>
+                        <rect x="24" y="75" width="152" height="52" rx="10" fill="#09090B" stroke="#F3E5AB" stroke-width="2"/>
+                        <circle cx="52" cy="102" r="9" fill="#D4AF37"/>
+                        <circle cx="148" cy="102" r="9" fill="#D4AF37"/>
+                        <rect x="78" y="95" width="44" height="14" rx="3" fill="#18181D" stroke="#D4AF37" stroke-width="1.2"/>
+                    </svg>
+                    <div class="text-center z-10 border-t border-gold/30 pt-2">
+                        <span class="font-royal text-xs tracking-[0.28em] text-gold font-bold">IMPERIAL DESIGN</span>
+                    </div>
+                `;
+            }
+        }
+
+        function switchShowcase(key) {
+            activeShowcaseKey = key;
+            ['vip', 'baku', 'poster'].forEach(k => {
+                const btn = document.getElementById(`tab-${k}`);
+                if (k === key) {
+                    btn.className = "showcase-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border border-gold bg-gold/20 text-gold";
+                } else {
+                    btn.className = "showcase-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border border-white/10 bg-cardbg text-gray-300 hover:border-gold/40";
+                }
+            });
+            renderShowcase();
+        }
+
+        // Переключение языка всего сайта (RU / EN / AZ)
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            // Обновляем активную кнопку языка в шапке
+            ['ru', 'en', 'az'].forEach(l => {
+                const btn = document.getElementById(`lang-${l}`);
+                if (l === lang) {
+                    btn.className = "lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition-all bg-gold text-obsidian shadow-sm";
+                } else {
+                    btn.className = "lang-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-all text-gray-400 hover:text-white";
+                }
+            });
+
+            // Переводим все текстовые узлы с data-i18n
+            const t = translations[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (t[key]) {
+                    el.textContent = t[key];
+                }
+            });
+
+            // Переводим плейсхолдеры форм
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (t[key]) {
+                    el.setAttribute('placeholder', t[key]);
+                }
+            });
+
+            // Обновляем выпадающий список тарифов в модалке
+            populateTariffSelect();
+            // Перерисовываем каталог и шоукейс
+            renderCatalog();
+            renderShowcase();
+        }
+
+        // Заполнение select тарифов в модальном окне
+        function populateTariffSelect(selectedId = null) {
+            const select = document.getElementById('order-tariff');
+            const prevVal = selectedId || select.value || 'vip';
+            select.innerHTML = catalogItems.map(item => `
+                <option value="${item.id}" ${item.id === prevVal ? 'selected' : ''}>
+                    ${item.title[currentLang]} — ${item.price}
+                </option>
+            `).join('');
+            updateModalPrice();
+        }
+
+        function updateModalPrice() {
+            const selectedId = document.getElementById('order-tariff').value;
+            const found = catalogItems.find(i => i.id === selectedId);
+            if (found) {
+                document.getElementById('modal-total-price').textContent = found.price;
+            }
+        }
+
+        // Открытие и закрытие модального окна заказа
+        function openOrderModal(tariffId = 'vip') {
+            populateTariffSelect(tariffId);
+            resetOrderFormView();
+            const modal = document.getElementById('order-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('order-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function resetOrderFormView() {
+            document.getElementById('order-form').classList.remove('hidden');
+            document.getElementById('order-result').classList.add('hidden');
+        }
+
+        // Обработка формы и генерация чека заказа на выбранном языке
+        function handleOrderSubmit(e) {
+            e.preventDefault();
+            const t = translations[currentLang];
+            const tariffId = document.getElementById('order-tariff').value;
+            const item = catalogItems.find(i => i.id === tariffId);
+
+            const car = document.getElementById('order-car').value.trim();
+            const plate = document.getElementById('order-plate').value.trim() || t.receiptNone;
+            const wishes = document.getElementById('order-wishes').value.trim() || t.receiptNone;
+            const contactType = document.getElementById('order-contact-type').value;
+            const contactVal = document.getElementById('order-contact-value').value.trim();
+
+            const orderSummary = [
+                t.receiptHeader,
+                `━━━━━━━━━━━━━━━━━━━━`,
+                `• ${t.receiptTariff}: ${item.title[currentLang]}`,
+                `• ${t.receiptPrice}: ${item.price}`,
+                `• ${t.receiptCar}: ${car}`,
+                `• ${t.receiptPlate}: ${plate}`,
+                `• ${t.receiptWishes}: ${wishes}`,
+                `• ${t.receiptContact} (${contactType}): ${contactVal}`,
+                `━━━━━━━━━━━━━━━━━━━━`,
+                `@imperial_.design`
+            ].join('\n');
+
+            document.getElementById('generated-order-text').value = orderSummary;
+            document.getElementById('order-form').classList.add('hidden');
+            document.getElementById('order-result').classList.remove('hidden');
+        }
+
+        // Копирование текста через document.execCommand('copy') (надежно работает в iframe и мобильных браузерах)
+        function copyToClipboardSafe(text) {
+            const textarea = document.getElementById('generated-order-text');
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+            } catch (err) {
+                console.warn('Copy fallback triggered', err);
+            }
+        }
+
+        function copyOrderTextOnly() {
+            const text = document.getElementById('generated-order-text').value;
+            copyToClipboardSafe(text);
+            showToast(translations[currentLang].toastCopied);
+        }
+
+        // Копирование текста заказа и переход в Instagram Direct @imperial_.design
+        function sendToInstagramDirect() {
+            const text = document.getElementById('generated-order-text').value;
+            copyToClipboardSafe(text);
+            showToast(translations[currentLang].toastCopied);
+
+            // Небольшая задержка чтобы пользователь увидел уведомление о копировании, затем переход в Instagram
+            setTimeout(() => {
+                window.open('https://ig.me/m/imperial_.design', '_blank', 'noopener,noreferrer');
+            }, 600);
+        }
+
+        // Всплывающее уведомление (Toast)
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4000);
+        }
+
+        // Закрытие модального окна по клику на фон
+        document.getElementById('order-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeOrderModal();
+            }
+        });
+
+        // Инициализация при загрузке
+        window.addEventListener('DOMContentLoaded', () => {
+            setLanguage('ru');
+        });
+    </script>
+</body>
+</html>
